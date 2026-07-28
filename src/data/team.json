@@ -1,0 +1,74 @@
+[
+  {
+    "id": 1,
+    "name": "Golam Rabbani",
+    "designation": "Senior Manager,HOD",
+    "email": "rabbani@auko-tex.com",
+    "phone": "01955550222",
+    "photo": "/team/rabbani.png"
+  },
+  {
+    "id": 2,
+    "name": "Md. Moniruzzaman Monir",
+    "designation": "Deputy Manager,Cyber & Network Security",
+    "email": "monir.zaman@auko-texgroup.com",
+    "phone": "01955550333",
+    "photo": "/team/monir.png"
+  },
+   {
+    "id": 3,
+    "name": "Saniat Jahan",
+    "designation": "Assistant Manager,R&D",
+    "email": "saniat@auko-texgroup.com",
+    "phone": "01955550317",
+    "photo": "/team/saniatt.png"
+  },
+  {
+    "id": 4,
+    "name": "Nayem Uddin",
+    "designation": "Assistant Manager,Service & Support",
+    "email": "saniat@auko-texgroup.com",
+    "phone": "01955550315",
+    "photo": "/team/nayemm.png"
+  },
+  {
+    "id": 5,
+    "name": "Md. Shakil Ahmmed",
+    "designation": "Senior Executive,Cyber & Network Security",
+    "email": "shakil.it@auko-texgroup.com",
+    "phone": "01955550320",
+    "photo": "/team/shakill.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Tamim Hosain",
+    "designation": "Senior Executive,Service & Support",
+    "email": "tamim@auko-texgroup.com",
+    "phone": "01955550321",
+    "photo": "/team/tamimm.jpg"
+  },
+   {
+    "id": 7,
+    "name": "Redul Hossen",
+    "designation": "Junior Executive,R&D",
+    "email": "redul@auko-texgroup.com",
+    "phone": "01955550319",
+    "photo": "/team/redull.png"
+  },
+  {
+    "id": 8,
+    "name": "Rakib Hossain",
+    "designation": "Assistant Executive,Support",
+    "email": "rakib@auko-texgroup.com",
+    "phone": "01847500820",
+    "photo": "/team/rakibb.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Md Atiq Foysal",
+    "designation": "Assistant Executive,Support",
+    "email": "atiq@auko-texgroup.com",
+    "phone": "01847500821",
+    "photo": "/team/atiqq.jpg"
+  }
+]
