@@ -12,7 +12,8 @@ Previously, all machine IP addresses and web links were maintained in an Excel f
 - Machine information
 - IT Department page
 - Responsive design
-<img width="1570" height="908" alt="image" src="https://github.com/user-attachments/assets/5bd4fd7b-5e39-4836-a6b7-6c73314465bc" />
+<img width="1211" height="901" alt="image" src="https://github.com/user-attachments/assets/74197ebe-a709-458b-a886-90bbed2df60d" />
+
 
 ## Built With
 
